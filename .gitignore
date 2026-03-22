@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Models
+*.joblib
+*.pkl
+
+# Data
+*.csv
+
+# Outputs
+outputs/
+*.png
+polar*.txt
+summary*.txt
+
+# Virtual env
+venv/
+.venv/
+
+# VS Code
+.vscode/
+*(1).py
+xfoil.exe
+generate_naca_dataset (1).py
+run_xfoil_dataset (1).py
